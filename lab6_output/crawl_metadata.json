@@ -1,0 +1,26 @@
+{
+  "seed": "https://books.toscrape.com/",
+  "crawled_at": "2026-11-23T15:00:32.161506+00:00",
+  "scope": "books.toscrape.com",
+  "limits": {
+    "max_requests": 8,
+    "max_depth": 2,
+    "max_listings": 2,
+    "max_books": 6
+  },
+  "effective_delay": 0.5,
+  "robots_exists": false,
+  "stats": {
+    "duplicates_avoided": 23,
+    "quota_skipped": 34,
+    "attempts": 8,
+    "saved_pages": 8,
+    "books": 6,
+    "queued": 8,
+    "frontier_remaining": 0
+  },
+  "fetch_stats": {
+    "network_requests": 8,
+    "http_200": 8
+  }
+}
